@@ -12,13 +12,22 @@
       "bundler": "metro"
     },
     "android": {
-      "package": "com.rahulchauhan.minicrm"
+      "package": "com.rahulchauhan.minicrm",
+      "runtimeVersion": "1.0.0"
     },
     "extra": {
       "eas": {
         "projectId": "32a59d82-23bb-4fcb-a2b5-d549f5aeb72f"
       }
     },
-    "owner": "rahul-chauhan"
+    "owner": "rahul-chauhan",
+    "updates": {
+      "url": "https://u.expo.dev/32a59d82-23bb-4fcb-a2b5-d549f5aeb72f"
+    },
+    "ios": {
+      "runtimeVersion": {
+        "policy": "appVersion"
+      }
+    }
   }
 }

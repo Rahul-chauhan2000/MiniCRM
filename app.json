@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "MiniCRM",
+    "slug": "minicrm",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "web": {
+      "bundler": "metro"
+    },
+    "android": {
+      "package": "com.rahulchauhan.minicrm"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "32a59d82-23bb-4fcb-a2b5-d549f5aeb72f"
+      }
+    },
+    "owner": "rahul-chauhan"
+  }
+}
